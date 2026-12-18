@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Photo from "@/components/Photo";
 import Reveal from "@/components/Reveal";
-import { site, story } from "@/lib/content";
+import { story } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Our Story" };
 
 export default function StoryPage() {
   return (
     <div className="mx-auto max-w-6xl px-6 pt-16 md:pt-24">
-      <p className="mb-4 text-sm uppercase tracking-widest text-chili">{site.years} years</p>
+      <p className="mb-4 text-sm uppercase tracking-widest text-chili">Over 40 years</p>
       <h1 className="max-w-3xl text-5xl sm:text-7xl">Our story</h1>
       <p className="mt-6 max-w-2xl text-xl text-ink/70">{story.intro}</p>
 
